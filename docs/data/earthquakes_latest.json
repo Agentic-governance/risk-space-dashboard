@@ -2,12 +2,26 @@
   "metadata": {
     "source": "Japan Meteorological Agency (JMA)",
     "url": "https://www.jma.go.jp/bosai/quake/data/list.json",
-    "fetched_at": "2026-11-28T23:10:44+00:00",
+    "fetched_at": "2026-11-29T03:57:42+00:00",
     "filter_window_hours": 24,
-    "total_count": 7,
+    "total_count": 6,
     "description": "Earthquakes in the last 24 hours with coordinates, magnitude, observed shindo, and earthquake_multiplier for the risk model."
   },
   "earthquakes": [
+    {
+      "event_id": "20261129081727_20261129081449_VXSE5k_1",
+      "time": "2026-11-28T23:14:00+00:00",
+      "time_jst": "2026-11-29T08:14:00+09:00",
+      "lat": 36.5,
+      "lon": 141.1,
+      "magnitude": 3.4,
+      "depth_km": 50.0,
+      "max_shindo_raw": "1",
+      "max_shindo": 1,
+      "location_name": "Off the Coast of Ibaraki Prefecture",
+      "source": "jma_quake_list",
+      "earthquake_multiplier": 1.25
+    },
     {
       "event_id": "20261129074935_20261129074647_VXSE5k_1",
       "time": "2026-11-28T22:46:00+00:00",
@@ -77,34 +91,6 @@
       "location_name": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
       "source": "jma_quake_list",
       "earthquake_multiplier": 1.5
-    },
-    {
-      "event_id": "20261128115958_20261128115713_VXSE5k_1",
-      "time": "2026-11-28T02:57:00+00:00",
-      "time_jst": "2026-11-28T11:57:00+09:00",
-      "lat": 32.3,
-      "lon": 130.4,
-      "magnitude": 2.4,
-      "depth_km": 10.0,
-      "max_shindo_raw": "1",
-      "max_shindo": 1,
-      "location_name": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
-      "source": "jma_quake_list",
-      "earthquake_multiplier": 1.5
-    },
-    {
-      "event_id": "20261128095738_20261128095450_VXSE5k_1",
-      "time": "2026-11-28T00:54:00+00:00",
-      "time_jst": "2026-11-28T09:54:00+09:00",
-      "lat": 33.3,
-      "lon": 132.9,
-      "magnitude": 3.2,
-      "depth_km": 30.0,
-      "max_shindo_raw": "1",
-      "max_shindo": 1,
-      "location_name": "Western Kochi Prefecture",
-      "source": "jma_quake_list",
-      "earthquake_multiplier": 1.45
     }
   ]
 }
