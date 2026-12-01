@@ -2,12 +2,40 @@
   "metadata": {
     "source": "Japan Meteorological Agency (JMA)",
     "url": "https://www.jma.go.jp/bosai/quake/data/list.json",
-    "fetched_at": "2026-12-01T03:27:06+00:00",
+    "fetched_at": "2026-12-01T21:47:38+00:00",
     "filter_window_hours": 24,
-    "total_count": 6,
+    "total_count": 3,
     "description": "Earthquakes in the last 24 hours with coordinates, magnitude, observed shindo, and earthquake_multiplier for the risk model."
   },
   "earthquakes": [
+    {
+      "event_id": "20261202030914_20261202030627_VXSE5k_1",
+      "time": "2026-12-01T18:06:00+00:00",
+      "time_jst": "2026-12-02T03:06:00+09:00",
+      "lat": 40.9,
+      "lon": 142.1,
+      "magnitude": 3.5,
+      "depth_km": 50.0,
+      "max_shindo_raw": "1",
+      "max_shindo": 1,
+      "location_name": "Off the east Coast of Aomori Prefecture",
+      "source": "jma_quake_list",
+      "earthquake_multiplier": 1.25
+    },
+    {
+      "event_id": "20261201215610_20261201215303_VXSE5k_1",
+      "time": "2026-12-01T12:53:00+00:00",
+      "time_jst": "2026-12-01T21:53:00+09:00",
+      "lat": 43.3,
+      "lon": 147.1,
+      "magnitude": 4.3,
+      "depth_km": 50.0,
+      "max_shindo_raw": "1",
+      "max_shindo": 1,
+      "location_name": "Off the east Coast of Hokkaido",
+      "source": "jma_quake_list",
+      "earthquake_multiplier": 1.6
+    },
     {
       "event_id": "20261201085710_20261201085255_VXSE5k_1",
       "time": "2026-11-30T23:52:00+00:00",
@@ -21,76 +49,6 @@
       "location_name": "Adjacent Sea of Goto Islands",
       "source": "jma_quake_list",
       "earthquake_multiplier": 1.5
-    },
-    {
-      "event_id": "20261201060504_20261201055948_VXSE5k_1",
-      "time": "2026-11-30T20:59:00+00:00",
-      "time_jst": "2026-12-01T05:59:00+09:00",
-      "lat": 32.3,
-      "lon": 130.5,
-      "magnitude": 3.4,
-      "depth_km": 10.0,
-      "max_shindo_raw": "3",
-      "max_shindo": 3,
-      "location_name": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
-      "source": "jma_quake_list",
-      "earthquake_multiplier": 1.7
-    },
-    {
-      "event_id": "20261201060357_20261201055948_VXSE52_0",
-      "time": "2026-11-30T20:59:00+00:00",
-      "time_jst": "2026-12-01T05:59:00+09:00",
-      "lat": 32.3,
-      "lon": 130.5,
-      "magnitude": 3.4,
-      "depth_km": 10.0,
-      "max_shindo_raw": null,
-      "max_shindo": null,
-      "location_name": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
-      "source": "jma_quake_list",
-      "earthquake_multiplier": 1.65
-    },
-    {
-      "event_id": "20261201060120_20261201055948_VXSE51_0",
-      "time": "2026-11-30T20:59:00+00:00",
-      "time_jst": "2026-12-01T05:59:00+09:00",
-      "lat": null,
-      "lon": null,
-      "magnitude": null,
-      "depth_km": null,
-      "max_shindo_raw": "3",
-      "max_shindo": 3,
-      "location_name": "",
-      "source": "jma_quake_list",
-      "earthquake_multiplier": 1.05
-    },
-    {
-      "event_id": "20261130191419_20261130191054_VXSE5k_1",
-      "time": "2026-11-30T10:10:00+00:00",
-      "time_jst": "2026-11-30T19:10:00+09:00",
-      "lat": 36.8,
-      "lon": 140.6,
-      "magnitude": 3.9,
-      "depth_km": 10.0,
-      "max_shindo_raw": "2",
-      "max_shindo": 2,
-      "location_name": "Northern Ibaraki Prefecture",
-      "source": "jma_quake_list",
-      "earthquake_multiplier": 1.65
-    },
-    {
-      "event_id": "20261130135647_20261130135318_VXSE5k_1",
-      "time": "2026-11-30T04:53:00+00:00",
-      "time_jst": "2026-11-30T13:53:00+09:00",
-      "lat": 28.1,
-      "lon": 129.0,
-      "magnitude": 3.8,
-      "depth_km": 40.0,
-      "max_shindo_raw": "2",
-      "max_shindo": 2,
-      "location_name": "Adjacent Sea of Amami-Oshima Island",
-      "source": "jma_quake_list",
-      "earthquake_multiplier": 1.25
     }
   ]
 }
