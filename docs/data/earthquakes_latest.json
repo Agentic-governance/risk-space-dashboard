@@ -2,12 +2,54 @@
   "metadata": {
     "source": "Japan Meteorological Agency (JMA)",
     "url": "https://www.jma.go.jp/bosai/quake/data/list.json",
-    "fetched_at": "2026-12-09T02:06:20+00:00",
+    "fetched_at": "2026-12-09T14:18:11+00:00",
     "filter_window_hours": 24,
-    "total_count": 4,
+    "total_count": 5,
     "description": "Earthquakes in the last 24 hours with coordinates, magnitude, observed shindo, and earthquake_multiplier for the risk model."
   },
   "earthquakes": [
+    {
+      "event_id": "20261209231546_20261209231241_VXSE5k_1",
+      "time": "2026-12-09T14:12:00+00:00",
+      "time_jst": "2026-12-09T23:12:00+09:00",
+      "lat": 24.6,
+      "lon": 125.1,
+      "magnitude": 3.4,
+      "depth_km": 40.0,
+      "max_shindo_raw": "1",
+      "max_shindo": 1,
+      "location_name": "Adjacent Sea of​ Miyakojima Island",
+      "source": "jma_quake_list",
+      "earthquake_multiplier": 1.25
+    },
+    {
+      "event_id": "20261209203751_20261209203455_VXSE5k_1",
+      "time": "2026-12-09T11:34:00+00:00",
+      "time_jst": "2026-12-09T20:34:00+09:00",
+      "lat": 37.2,
+      "lon": 136.9,
+      "magnitude": 3.1,
+      "depth_km": 10.0,
+      "max_shindo_raw": "1",
+      "max_shindo": 1,
+      "location_name": "Noto, Ishikawa Prefecture",
+      "source": "jma_quake_list",
+      "earthquake_multiplier": 1.65
+    },
+    {
+      "event_id": "20261209181344_20261209181054_VXSE5k_1",
+      "time": "2026-12-09T09:10:00+00:00",
+      "time_jst": "2026-12-09T18:10:00+09:00",
+      "lat": 32.4,
+      "lon": 130.5,
+      "magnitude": 2.6,
+      "depth_km": 10.0,
+      "max_shindo_raw": "1",
+      "max_shindo": 1,
+      "location_name": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "source": "jma_quake_list",
+      "earthquake_multiplier": 1.5
+    },
     {
       "event_id": "20261209054451_20261209054200_VXSE5k_1",
       "time": "2026-12-08T20:42:00+00:00",
@@ -33,34 +75,6 @@
       "max_shindo_raw": "1",
       "max_shindo": 1,
       "location_name": "Kumamoto Region, Kumamoto Prefecture",
-      "source": "jma_quake_list",
-      "earthquake_multiplier": 1.5
-    },
-    {
-      "event_id": "20261208170346_20261208170103_VXSE5k_1",
-      "time": "2026-12-08T08:01:00+00:00",
-      "time_jst": "2026-12-08T17:01:00+09:00",
-      "lat": 32.4,
-      "lon": 130.5,
-      "magnitude": 2.5,
-      "depth_km": 10.0,
-      "max_shindo_raw": "1",
-      "max_shindo": 1,
-      "location_name": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
-      "source": "jma_quake_list",
-      "earthquake_multiplier": 1.5
-    },
-    {
-      "event_id": "20261208124704_20261208124408_VXSE5k_1",
-      "time": "2026-12-08T03:44:00+00:00",
-      "time_jst": "2026-12-08T12:44:00+09:00",
-      "lat": 36.5,
-      "lon": 137.9,
-      "magnitude": 2.1,
-      "depth_km": 0.0,
-      "max_shindo_raw": "1",
-      "max_shindo": 1,
-      "location_name": "Northern Nagano Prefecture",
       "source": "jma_quake_list",
       "earthquake_multiplier": 1.5
     }
