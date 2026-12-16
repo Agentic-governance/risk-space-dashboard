@@ -2,12 +2,54 @@
   "metadata": {
     "source": "Japan Meteorological Agency (JMA)",
     "url": "https://www.jma.go.jp/bosai/quake/data/list.json",
-    "fetched_at": "2026-12-16T15:38:56+00:00",
+    "fetched_at": "2026-12-16T22:56:19+00:00",
     "filter_window_hours": 24,
-    "total_count": 7,
+    "total_count": 9,
     "description": "Earthquakes in the last 24 hours with coordinates, magnitude, observed shindo, and earthquake_multiplier for the risk model."
   },
   "earthquakes": [
+    {
+      "event_id": "20261217063905_20261217063629_VXSE5k_1",
+      "time": "2026-12-16T21:36:00+00:00",
+      "time_jst": "2026-12-17T06:36:00+09:00",
+      "lat": 32.4,
+      "lon": 130.5,
+      "magnitude": 3.2,
+      "depth_km": 10.0,
+      "max_shindo_raw": "1",
+      "max_shindo": 1,
+      "location_name": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "source": "jma_quake_list",
+      "earthquake_multiplier": 1.65
+    },
+    {
+      "event_id": "20261217062645_20261217062417_VXSE5k_1",
+      "time": "2026-12-16T21:24:00+00:00",
+      "time_jst": "2026-12-17T06:24:00+09:00",
+      "lat": 35.4,
+      "lon": 135.7,
+      "magnitude": 2.5,
+      "depth_km": 10.0,
+      "max_shindo_raw": "1",
+      "max_shindo": 1,
+      "location_name": "Reinan,  Fukui Prefecture",
+      "source": "jma_quake_list",
+      "earthquake_multiplier": 1.5
+    },
+    {
+      "event_id": "20261217010408_20261217010133_VXSE5k_1",
+      "time": "2026-12-16T16:01:00+00:00",
+      "time_jst": "2026-12-17T01:01:00+09:00",
+      "lat": 32.3,
+      "lon": 130.4,
+      "magnitude": 2.5,
+      "depth_km": 10.0,
+      "max_shindo_raw": "1",
+      "max_shindo": 1,
+      "location_name": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "source": "jma_quake_list",
+      "earthquake_multiplier": 1.5
+    },
     {
       "event_id": "20261216181745_20261216181520_VXSE5k_1",
       "time": "2026-12-16T09:15:00+00:00",
@@ -91,20 +133,6 @@
       "location_name": "Off the west Coast of Ogasawara Islands",
       "source": "jma_quake_list",
       "earthquake_multiplier": 3.0
-    },
-    {
-      "event_id": "20261216033000_20261216032638_VXSE5k_1",
-      "time": "2026-12-15T18:26:00+00:00",
-      "time_jst": "2026-12-16T03:26:00+09:00",
-      "lat": 34.3,
-      "lon": 139.2,
-      "magnitude": 2.5,
-      "depth_km": 10.0,
-      "max_shindo_raw": "1",
-      "max_shindo": 1,
-      "location_name": "Adjacent Sea of Niijima Island, Kozushima Island",
-      "source": "jma_quake_list",
-      "earthquake_multiplier": 1.5
     }
   ]
 }
