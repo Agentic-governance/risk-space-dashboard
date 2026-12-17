@@ -2,12 +2,26 @@
   "metadata": {
     "source": "Japan Meteorological Agency (JMA)",
     "url": "https://www.jma.go.jp/bosai/quake/data/list.json",
-    "fetched_at": "2026-12-16T22:56:19+00:00",
+    "fetched_at": "2026-12-17T03:06:17+00:00",
     "filter_window_hours": 24,
-    "total_count": 9,
+    "total_count": 7,
     "description": "Earthquakes in the last 24 hours with coordinates, magnitude, observed shindo, and earthquake_multiplier for the risk model."
   },
   "earthquakes": [
+    {
+      "event_id": "20261217113420_20261217113152_VXSE5k_1",
+      "time": "2026-12-17T02:31:00+00:00",
+      "time_jst": "2026-12-17T11:31:00+09:00",
+      "lat": 32.5,
+      "lon": 130.6,
+      "magnitude": 3.2,
+      "depth_km": 10.0,
+      "max_shindo_raw": "2",
+      "max_shindo": 2,
+      "location_name": "Kumamoto Region, Kumamoto Prefecture",
+      "source": "jma_quake_list",
+      "earthquake_multiplier": 1.65
+    },
     {
       "event_id": "20261217063905_20261217063629_VXSE5k_1",
       "time": "2026-12-16T21:36:00+00:00",
@@ -91,48 +105,6 @@
       "location_name": "Kumamoto Region, Kumamoto Prefecture",
       "source": "jma_quake_list",
       "earthquake_multiplier": 1.65
-    },
-    {
-      "event_id": "20261216110719_20261216110435_VXSE5k_1",
-      "time": "2026-12-16T02:04:00+00:00",
-      "time_jst": "2026-12-16T11:04:00+09:00",
-      "lat": 34.2,
-      "lon": 135.2,
-      "magnitude": 2.7,
-      "depth_km": 10.0,
-      "max_shindo_raw": "1",
-      "max_shindo": 1,
-      "location_name": "Northern Wakayama Prefecture",
-      "source": "jma_quake_list",
-      "earthquake_multiplier": 1.5
-    },
-    {
-      "event_id": "20261216105026_20261216104742_VXSE5k_1",
-      "time": "2026-12-16T01:47:00+00:00",
-      "time_jst": "2026-12-16T10:47:00+09:00",
-      "lat": 32.4,
-      "lon": 130.5,
-      "magnitude": 2.9,
-      "depth_km": 10.0,
-      "max_shindo_raw": "2",
-      "max_shindo": 2,
-      "location_name": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
-      "source": "jma_quake_list",
-      "earthquake_multiplier": 1.5
-    },
-    {
-      "event_id": "20261216100700_20261216100202_VXSE5k_1",
-      "time": "2026-12-16T01:02:00+00:00",
-      "time_jst": "2026-12-16T10:02:00+09:00",
-      "lat": 27.5,
-      "lon": 139.1,
-      "magnitude": 6.0,
-      "depth_km": 560.0,
-      "max_shindo_raw": "2",
-      "max_shindo": 2,
-      "location_name": "Off the west Coast of Ogasawara Islands",
-      "source": "jma_quake_list",
-      "earthquake_multiplier": 3.0
     }
   ]
 }
